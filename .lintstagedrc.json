@@ -1,0 +1,7 @@
+{
+  "packages/shared/**/*.{ts,js}": [
+    "pnpm --filter @splitty/shared exec eslint --fix",
+    "prettier --write"
+  ],
+  "*.{json,md,yml,yaml}": ["prettier --write"]
+}
