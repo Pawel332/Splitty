@@ -1,0 +1,126 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+:root {
+  --splitty-bg: #fafafa;
+  --splitty-surface: #ffffff;
+  --splitty-ink: #111827;
+  --splitty-muted: #6b7280;
+  --splitty-line: #e5e7eb;
+  --splitty-brand: #0f6a4f;
+  --splitty-brand-hover: #0b533d;
+}
+
+body {
+  background-color: var(--splitty-bg);
+  color: var(--splitty-ink);
+  font-feature-settings:
+    'cv02' 1,
+    'cv03' 1,
+    'cv04' 1,
+    'cv11' 1;
+  -webkit-font-smoothing: antialiased;
+}
+
+.splitty-navbar {
+  min-height: 76px;
+  background-color: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--splitty-line);
+}
+
+.splitty-card {
+  background-color: var(--splitty-surface);
+  border: 1px solid var(--splitty-line);
+  border-radius: 6px;
+}
+
+.splitty-btn-brand {
+  background-color: var(--splitty-brand);
+  border: 1px solid var(--splitty-brand);
+  color: #ffffff;
+  border-radius: 6px;
+  font-weight: 500;
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.splitty-btn-brand:hover,
+.splitty-btn-brand:focus {
+  background-color: var(--splitty-brand-hover);
+  border-color: var(--splitty-brand-hover);
+  color: #ffffff;
+}
+
+.splitty-btn-outline {
+  background-color: transparent;
+  border: 1px solid var(--splitty-line);
+  color: var(--splitty-ink);
+  border-radius: 6px;
+  font-weight: 500;
+  transition:
+    border-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.splitty-btn-outline:hover,
+.splitty-btn-outline:focus {
+  background-color: transparent;
+  border-color: var(--splitty-ink);
+  color: var(--splitty-ink);
+}
+
+.splitty-nav-link {
+  position: relative;
+  color: var(--splitty-muted) !important;
+  font-weight: 500;
+  border-radius: 0;
+  padding: 0.65rem 0.25rem !important;
+  margin: 0 0.65rem;
+  background-color: transparent !important;
+  transition: color 0.15s ease;
+}
+
+.splitty-nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background-color: var(--splitty-brand);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.18s ease;
+}
+
+.splitty-nav-link:hover {
+  color: var(--splitty-ink) !important;
+}
+
+.splitty-nav-link.active {
+  color: var(--splitty-ink) !important;
+}
+
+.splitty-nav-link.active::after {
+  transform: scaleX(1);
+}
+
+.splitty-code-box {
+  background-color: #f9fafb;
+  border: 1px solid var(--splitty-line);
+  border-radius: 6px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.9rem;
+  letter-spacing: 0.1em;
+}
+
+.progress {
+  height: 4px;
+  background-color: var(--splitty-line);
+  border-radius: 999px;
+}
+
+.progress-bar {
+  background-color: var(--splitty-brand);
+}
