@@ -16,6 +16,11 @@ module.exports = {
         'ui',
         'ci',
         'docs',
+        'backend',
+        'frontend',
+        'shared',
+        'db',
+        'docker'
       ],
     ],
   },
